@@ -1,0 +1,19 @@
+{
+    "name": "Runtime.Input",
+    "rootNamespace": "",
+    "references": [
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:bc1e27634b7645a5934427845a484280",
+        "GUID:b0214a6008ed146ff8f122a6a9c2f6cc",
+        "GUID:ade55d09eeea47958fe8625104220f3e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

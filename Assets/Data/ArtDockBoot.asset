@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 840306570de844809814baf86de23173, type: 3}
+  m_Name: ArtDockBoot
+  m_EditorClassIdentifier: Runtime.Bootstrap::Runtime.Bootstrap.BootstrapConfig
+  _loaders:
+    _name: Default Loader
+    loaders:
+    - {fileID: 11400000, guid: ee7ccbd5957da3a448680c6bc2aab61c, type: 2}
+    - {fileID: 11400000, guid: ff5b5d03401ec1b4fb901e08b556e9f4, type: 2}
+    - {fileID: 11400000, guid: 0b508071129eb684191bc06c8bc34f6e, type: 2}
+    - {fileID: 11400000, guid: 8ccdb9aa03369e94faf6a9f14ec82c25, type: 2}
